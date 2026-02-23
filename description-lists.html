@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<!--
+  TOPIC 6: LISTS
+  FILE: description-lists.html
+
+  WHAT:
+    Demonstrates description lists (<dl>) with terms (<dt>) and descriptions (<dd>).
+
+  HOW:
+    1. Open this file in your browser.
+    2. Observe how terms and descriptions are visually paired.
+    3. Notice that you can have multiple <dd> elements for one <dt>.
+
+  WHY:
+    Description lists are perfect for glossaries, FAQs, metadata, and any
+    name-value pairs. They provide semantic meaning beyond simple lists.
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Description Lists</title>
+  </head>
+  <body>
+    <h1>Description Lists</h1>
+
+    <p>
+      Description lists (<code>&lt;dl&gt;</code>) pair terms with their
+      descriptions. They're useful for glossaries, FAQs, and metadata.
+    </p>
+
+    <h2>Glossary Example</h2>
+    <!--
+      <dl> = description list (container)
+      <dt> = description term (the term being defined)
+      <dd> = description definition (the definition/description)
+    -->
+    <dl>
+      <dt>HTML</dt>
+      <dd>HyperText Markup Language - the standard language for web pages</dd>
+
+      <dt>CSS</dt>
+      <dd>Cascading Style Sheets - used to style HTML documents</dd>
+
+      <dt>JavaScript</dt>
+      <dd>A programming language that adds interactivity to web pages</dd>
+    </dl>
+
+    <h2>FAQ Example</h2>
+    <dl>
+      <dt>What is HTML?</dt>
+      <dd>
+        HTML is the foundation of web pages. It structures content using tags
+        and elements.
+      </dd>
+
+      <dt>Do I need to learn CSS?</dt>
+      <dd>
+        While HTML provides structure, CSS controls the visual appearance.
+        Learning both is recommended for web development.
+      </dd>
+    </dl>
+
+    <h2>Multiple Descriptions</h2>
+    <p>
+      You can have multiple <code>&lt;dd&gt;</code> elements for a single
+      <code>&lt;dt&gt;</code>:
+    </p>
+    <dl>
+      <dt>Web Browser</dt>
+      <dd>Chrome</dd>
+      <dd>Firefox</dd>
+      <dd>Safari</dd>
+      <dd>Edge</dd>
+    </dl>
+  </body>
+</html>

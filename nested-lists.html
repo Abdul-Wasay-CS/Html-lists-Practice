@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<!--
+  TOPIC 6: LISTS
+  FILE: nested-lists.html
+
+  WHAT:
+    Demonstrates nested lists (lists inside list items) for hierarchical
+    structures like menus and outlines.
+
+  HOW:
+    1. Open this file in your browser.
+    2. Observe how nested lists create indentation and hierarchy.
+    3. Try adding more levels of nesting to see how it looks.
+
+  WHY:
+    Nested lists are essential for:
+    - Navigation menus with submenus
+    - Outlines and hierarchical content
+    - Multi-level categorization
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Nested Lists</title>
+    <style>
+      /* Basic styling to make nested structure clearer */
+      ul ul,
+      ol ol {
+        margin-top: 0.5rem;
+        margin-bottom: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Nested Lists</h1>
+
+    <p>
+      You can place lists inside list items to create hierarchical structures.
+      This is useful for navigation menus, outlines, and multi-level content.
+    </p>
+
+    <h2>Nested Unordered Lists</h2>
+    <!--
+      To nest a list, place a <ul> or <ol> inside a <li> element.
+      The browser will automatically indent nested lists.
+    -->
+    <ul>
+      <li>
+        Web Development
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </li>
+      <li>
+        Programming Languages
+        <ul>
+          <li>Python</li>
+          <li>Java</li>
+          <li>C++</li>
+        </ul>
+      </li>
+      <li>Design</li>
+    </ul>
+
+    <h2>Nested Ordered Lists</h2>
+    <ol>
+      <li>
+        Prepare
+        <ol>
+          <li>Gather materials</li>
+          <li>Set up workspace</li>
+        </ol>
+      </li>
+      <li>
+        Execute
+        <ol>
+          <li>Follow step 1</li>
+          <li>Follow step 2</li>
+        </ol>
+      </li>
+      <li>Review</li>
+    </ol>
+
+    <h2>Mixed Nesting</h2>
+    <p>
+      You can mix ordered and unordered lists:
+    </p>
+    <ol>
+      <li>
+        Main Topic
+        <ul>
+          <li>Subpoint A</li>
+          <li>Subpoint B</li>
+        </ul>
+      </li>
+      <li>
+        Another Topic
+        <ul>
+          <li>Subpoint C</li>
+        </ul>
+      </li>
+    </ol>
+
+    <h2>Best Practices</h2>
+    <ul>
+      <li>Keep nesting to 2-3 levels for readability</li>
+      <li>Use consistent indentation in your HTML code</li>
+      <li>Consider using CSS to style nested lists differently</li>
+    </ul>
+  </body>
+</html>

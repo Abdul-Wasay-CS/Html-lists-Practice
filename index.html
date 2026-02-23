@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lists - Index</title>
+  <style>
+    /* 02 folder theme adapted */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #eae9e8;
+      margin: 0;
+      padding: 0;
+      color: #222
+    }
+
+    .Main-Heading,
+    .header h1 {
+      font-size: 2rem;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: #2755af;
+      color: #fff;
+      padding: 1rem;
+      padding-left: 2rem;
+      text-align: center
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: .5rem;
+      padding: 1rem;
+      justify-content: center
+    }
+
+    .card {
+      background-color: #c7d0ea;
+      text-align: center;
+      border-radius: .5rem;
+      padding: .5rem 1rem;
+      margin: .5rem;
+      max-width: 800px
+    }
+
+    .desc {
+      font-size: 1.05rem;
+      color: #000;
+      margin-bottom: .5rem;
+      text-align: center
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 1rem auto;
+      padding: .75rem 1rem;
+      font-size: 1.05rem;
+      background: #157bae;
+      color: #fff;
+      border-radius: .75rem;
+      text-decoration: none
+    }
+
+    .btn:hover {
+      background: #155272
+    }
+  </style>
+</head>
+
+<body>
+  <header class="header">
+    <h1>Lists</h1>
+  </header>
+  <main class="container">
+    <div class="card">
+      <div class="desc">Unordered vs ordered lists and when to use each.</div>
+      <a class="btn" href="unordered-vs-ordered.html">Open unordered-vs-ordered.html</a>
+    </div>
+
+    <div class="card">
+      <div class="desc">Creating description lists for term/definition pairs.</div>
+      <a class="btn" href="description-lists.html">Open description-lists.html</a>
+    </div>
+
+    <div class="card">
+      <div class="desc">How to nest lists inside other lists to create sub-items.</div>
+      <a class="btn" href="nested-lists.html">Open nested-lists.html</a>
+    </div>
+  </main>
+</body>
+
+</html>
